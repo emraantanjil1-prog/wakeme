@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_canvas">#FF080E1E</color>
+    <color name="navy_surface">#FF0F182E</color>
+    <color name="navy_elevated">#FF182442</color>
+    <color name="orange_alarm">#FFFF6B1A</color>
+    <color name="emerald_active">#FF2EE59D</color>
+    <color name="coral_alert">#FFFF4D6A</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

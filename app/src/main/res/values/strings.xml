@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Where Alarm</string>
+    <string name="brand_header">WHERE ALARM</string>
+    <string name="brand_tagline">Never miss your destination.</string>
+    <string name="cta_create_alarm">CREATE LOCATION ALARM</string>
+    <string name="alarm_arrived_title">YOU HAVE ARRIVED!</string>
+    <string name="alarm_stop">STOP ALARM</string>
+    <string name="alarm_snooze_two_min">SNOOZE 2 MINUTES</string>
+    <string name="notification_channel_alarm_name">Arrival Alarms</string>
+    <string name="notification_channel_alarm_desc">High-priority alarm alerts triggered when your device enters a saved location geofence.</string>
+    <string name="geofence_latency_notice">Android passive geofencing balances battery life using Wi-Fi, cell, and GPS signals. Alerts typically fire within 30 seconds to 3 minutes of entry, and may take longer if stationary or if Wi-Fi scanning is off.</string>
+</resources>

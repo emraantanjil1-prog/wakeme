@@ -1,0 +1,6 @@
+{
+  "name": "Where Alarm",
+  "description": "Native Android location-based alarm using real Google Play Services geofencing, interactive Google Maps selection, and persistent local arrival alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
